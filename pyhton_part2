@@ -290,7 +290,7 @@ person = {
     "first_name": "Sohail",
     "last_name": "Mohammad",
     "age": 25,
-    "skills": ["java", "python"],
+    "skills": ["java", "python", c],
     "address": {
         "city": "Atlanta",
         "state": "Georgia"
